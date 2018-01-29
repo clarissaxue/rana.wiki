@@ -3,6 +3,7 @@
 After cloning the project, open a terminal window to the path directory of your project.  For the latest and greatest features, switch to the dev branch by running:
 
 `git checkout dev`
+
 and install the library dependencies.
 
 `npm install`
