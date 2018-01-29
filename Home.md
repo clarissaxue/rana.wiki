@@ -19,6 +19,7 @@ https://www.youtube.com/watch?v=SyyLvs0W86U
 ## Running the Simulator
 
 If you are running a mac and developing on ios, run:
+
 `npm run ios`
 <br/> 
 # Debugging
@@ -26,9 +27,11 @@ If you are running a mac and developing on ios, run:
 [React Native Debugger](https://github.com/jhen0409/react-native-debugger) allows you to debug react-native and redux.
 
 To get started make sure you have **homebrew** installed and run:
+
 `brew update && brew cask install react-native-debugger`
 
 Once you are running the app simulation, run:
+
 `npm run debugger`
 
 This will open an Electron app where you should see 3 components (redux, react-native, and a virtual code editor).
